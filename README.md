@@ -1,6 +1,7 @@
 # Hi, I'm Alharith Mayyasa 👋
 
 **Full Stack Developer (.NET & MERN)** with hands-on experience in AI integration, workflow automation and AI-powered products.
+
 مطوّر Full Stack (‎.NET وMERN) بخبرة في دمج الذكاء الاصطناعي وأتمتة سير العمل والمنتجات المبنية على الذكاء الاصطناعي.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Alharith%20Mayyasa-0A66C2?logo=linkedin&logoColor=white)](https://linkedin.com/in/alharth-mayasa-702858363)
