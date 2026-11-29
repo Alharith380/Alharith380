@@ -10,6 +10,7 @@
 | Project | What it is | Stack |
 |---------|-----------|-------|
 | [**arabic-manuscript-rag**](https://github.com/Alharith380/arabic-manuscript-rag) | OCR and RAG system for Arabic manuscripts: page pre-processing, Mistral OCR, semantic search and chat over the documents. Clean Architecture with CQRS and 87 tests. | .NET 8, MediatR, Qdrant, Docker |
+| [**CreatorPro**](https://github.com/Alharith380/CreatorPro-) | Team project: a social media management platform for creators. I built the ASP.NET Core 8 backend — JWT auth, Hangfire publishing jobs, YouTube / Facebook / Instagram integrations, Stripe and Paymera payments, SignalR notifications. | .NET 8, EF Core, Hangfire, SignalR |
 | [**ecobrain-813**](https://github.com/Alharith380/ecobrain-813) | Follows a methane emission from satellite detection to independent verification. Every number carries its source, and guardrail tests fail the build if science is hard-coded. | Python, .NET 8, React |
 | [**3laf-Pro**](https://github.com/Alharith380/3laf-Pro) | Feed and grain brokerage platform: atomic booking, a database-enforced append-only ledger, transactional outbox, web and offline-first mobile apps. | NestJS, Prisma, PostgreSQL, Next.js, Expo |
 | [**Bus-Booking-Project**](https://github.com/Alharith380/Bus-Booking-Project) | Intercity bus ticketing with seat holds, Stripe payments, QR e-tickets, admin dashboard and mobile app. | NestJS, MongoDB, Next.js, Expo |
